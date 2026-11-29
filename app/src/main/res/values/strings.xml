@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Neon Snake</string>
+
+    <!-- Navigation -->
+    <string name="nav_play">Игра</string>
+    <string name="nav_records">Рекорды</string>
+    <string name="nav_profile">Профиль</string>
+
+    <!-- HUD & Game Screen -->
+    <string name="hud_score">СЧЁТ</string>
+    <string name="hud_best">РЕКОРД</string>
+    <string name="hud_length">ДЛИНА</string>
+    <string name="mode_classic">Классика</string>
+    <string name="mode_turbo">Турбо ×2</string>
+    <string name="mode_zen">Дзен</string>
+    <string name="mode_classic_desc">Классические стены и плавное ускорение</string>
+    <string name="mode_turbo_desc">Высокая скорость и двойные очки</string>
+    <string name="mode_zen_desc">Без столкновений со стенами</string>
+
+    <string name="action_start_game">СТАРТ</string>
+    <string name="action_resume">ПРОДОЛЖИТЬ</string>
+    <string name="action_pause">Пауза</string>
+    <string name="action_restart">ЗАНОВО</string>
+    <string name="action_play_again">ИГРАТЬ СНОВА</string>
+
+    <string name="overlay_ready_title">NEON SNAKE</string>
+    <string name="overlay_ready_subtitle">Свайпай по полю или используй D-Pad. Каждое 5-е яблоко открывает золотую сферу!</string>
+    <string name="overlay_paused_title">ПАУЗА</string>
+    <string name="overlay_paused_subtitle">Змейка ждёт твоей команды</string>
+    <string name="overlay_gameover_title">ИГРА ОКОНЧЕНА</string>
+    <string name="badge_new_record">НОВЫЙ РЕКОРД!</string>
+    <string name="bonus_orb_active">БОНУС +50</string>
+    <string name="hint_swipe_controls">Свайп по полю или кнопки ниже</string>
+
+    <!-- D-Pad Content Descriptions -->
+    <string name="cd_move_up">Движение вверх</string>
+    <string name="cd_move_down">Движение вниз</string>
+    <string name="cd_move_left">Движение влево</string>
+    <string name="cd_move_right">Движение вправо</string>
+    <string name="cd_pause_game">Пауза или возобновление игры</string>
+    <string name="cd_restart_game">Начать партию заново</string>
+    <string name="cd_app_emblem">Эмблема Neon Snake</string>
+
+    <!-- Records Screen -->
+    <string name="records_title">ЗАЛ СЛАВЫ</string>
+    <string name="records_subtitle">Лучшие забеги на этом устройстве</string>
+    <string name="records_filter_all">Все</string>
+    <string name="records_local_notice">Рекорды сохраняются локально на устройстве. Облачную синхронизацию можно подключить позже через Firebase.</string>
+    <string name="records_empty_title">Пока нет рекордов</string>
+    <string name="records_empty_subtitle">Сыграй первую партию, чтобы открыть таблицу лучших результатов!</string>
+    <string name="records_length_label">Длина %1$d</string>
+    <string name="records_food_label">%1$d ябл.</string>
+
+    <!-- Profile & History Screen -->
+    <string name="profile_title">ПРОФИЛЬ</string>
+    <string name="profile_nickname_label">Никнейм игрока</string>
+    <string name="profile_nickname_placeholder">Введи имя (2–24 символа)</string>
+    <string name="profile_save_nickname">Сохранить</string>
+    <string name="profile_nickname_saved">Никнейм обновлён</string>
+    <string name="profile_nickname_error">От 2 до 24 символов</string>
+
+    <string name="stats_best_score">Лучший счёт</string>
+    <string name="stats_games_played">Партий сыграно</string>
+    <string name="stats_max_length">Макс. длина</string>
+    <string name="stats_by_mode_title">РЕКОРДЫ ПО РЕЖИМАМ</string>
+
+    <string name="settings_title">НАСТРОЙКИ</string>
+    <string name="settings_show_dpad">Показывать неоновый D-Pad</string>
+    <string name="settings_show_dpad_desc">Экранные кнопки направления под игровым полем</string>
+    <string name="settings_haptics">Тактильный отклик</string>
+    <string name="settings_haptics_desc">Вибрация при поворотах и сборе энергии</string>
+
+    <string name="history_title">ПОСЛЕДНИЕ ПАРТИИ</string>
+    <string name="history_empty">Здесь появится история твоих сыгранных партий.</string>
+    <string name="history_clear_button">Очистить историю</string>
+    <string name="history_clear_dialog_title">Сбросить рекорды и историю?</string>
+    <string name="history_clear_dialog_body">Все локально сохранённые партии и рекорды будут удалены с устройства.</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_confirm_clear">Очистить</string>
+</resources>

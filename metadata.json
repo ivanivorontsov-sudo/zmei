@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake",
+  "description": "Классическая неоновая ретро-аркада Змейка с облачными рекордами и таблицей лидеров.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
